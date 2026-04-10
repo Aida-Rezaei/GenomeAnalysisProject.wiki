@@ -47,7 +47,7 @@ The findings and biological interpretation match those of the paper
 ## Annotation data
 From NCBI Genbank database under accession numbers CP014529– CP014535
 
-#Timeline
+# Timeline
 ## Week1
 - Metadata table
 - FastQC on raw reads
