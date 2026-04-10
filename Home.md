@@ -6,14 +6,12 @@ Aida Rezaei
 ## Project title
 Re-analysis of *Zhang et al. 2017*: RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant *Enterococcus faecium* during growth in human serum
 
-## Project summary
-This project aims to reproduce and extend key analyses from the paper by Zhang et al. (2017), which investigated how vancomycin-resistant *Enterococcus faecium* adapts to growth in human serum. The project includes genome assembly, annotation, RNA-seq analysis, differential expression analysis, and extra analyses for Grade 5.
-
-## Main goals
-- Reproduce the required analyses from the paper
-- Identify genes involved in serum adaptation
-- Perform additional analyses beyond the minimum course requirements
-- Document all methods, results, and interpretations clearly
+## Goals
+- Reproduce the results and analyses from the paper
+- Assemble and annotate the genome
+- RNA-seq analysis from serum vs rich nutrient environments
+- Differential expression analysis
+- Extra Analyses
 
 ## Wiki Pages
 - [[Project Plan]]
@@ -32,7 +30,5 @@ This project aims to reproduce and extend key analyses from the paper by Zhang e
 - [[Daily Log]]
 
 ## Repository
-Main repository: https://github.com/Aida-Rezaei/GenomeAnalysisProject
+https://github.com/Aida-Rezaei/GenomeAnalysisProject
 
-## Notes
-This Wiki serves as the main documentation and lab report for the project.
