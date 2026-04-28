@@ -7,3 +7,8 @@ so it didnt need trimming, even though I did it and then deleted it
 **make sure you add the outputs here too!**
 well.. since i did trimming before, and downloaded the library's zip file to do it!!! i did FastQC on it again... and I deleted that as we ll because it was on the trimming folder
 I then decided to do CANU but that was such a pain because I couldn't download the libraries on my Jupyter notebook
+
+# 4/28/2026
+- copied the files to anther folder: genome_analysis_clear
+- showed the progress: everything GOOD!
+- downloaded the MUMer files on drive D
