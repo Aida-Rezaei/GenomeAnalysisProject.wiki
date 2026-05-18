@@ -18,6 +18,7 @@ Re-analysis of *Zhang et al. 2017*: RNA-seq and Tn-seq reveal fitness determinan
 - [[Paper Summary]]
 - [[Metadata]]
 - [[Reads Quality Control]]
+- [[Reads preprocessing]]
 - [[Genome Assembly]]
 - [[Assembly Evaluation]]
 - [[Annotation]]
