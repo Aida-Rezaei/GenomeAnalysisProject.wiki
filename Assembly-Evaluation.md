@@ -1,5 +1,4 @@
-*
-Our assembly is an almost-complete genome reconstruction with high continuity, but it is more fragmented than the reference assembly. Our assembly has 11 contigs (>= 500 bp) with a total length of 3119082 bp. The largest contig has a length of 2762476 bp, which is close to the size of the chromosome of the bacteria. This indicates that the main chromosome was successfully assembled into a single scaffold, while the other ten contigs are much smaller and are the plasmids (based on the paper).
+Our assembly is an almost-complete genome reconstruction with high continuity, but it is more fragmented than the reference assembly. Our assembly has 11 contigs (>= 500 bp) with a total length of 3119082 bp. The largest contig has a length of 2762476 bp, which is close to the size of the chromosome of the bacteria. This indicates that the main chromosome was successfully assembled into a single scaffold, while the other six out of ten shorter contigs are much smaller and are the plasmids (based on the paper).
 The differences could have been caused by:
 1. Repetitive or highly identical regions (such as rRNA, operons, or transposons) that can increase the read length beyond what the machine sets as the threshold.
 2. Sequencing errors that remain even after trimming can still affect the overlap accuracy
