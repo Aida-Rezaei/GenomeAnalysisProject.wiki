@@ -17,7 +17,7 @@ After trimming, there were 98 million bases with 35.71x coverage. Even though th
 
 <img width="834" height="511" alt="image" src="https://github.com/user-attachments/assets/c885d4b5-59ec-4918-9d27-e3887992bf9d" />
 
-The assembler categorizes the DNA sequences into unique reads, repeat-containing reads, and repeat-spanning reads. The unique reads include sequences that are found only once. The repeat-containing reads are reads with repetitive regions that are found in other gene regions as well. The repeat-spanning reads are the very long regions that cover a repetitive sequence and show the unique reads on either side of it. The assembler successfully assembles 11 contigs, with a total length of 3.12 Mbp. The biggest single piece is 2.76 Mbp, which is almost as large as the chromosome. The other ten fragments are much smaller and plasmids.
+The assembler categorizes the DNA sequences into unique reads, repeat-containing reads, and repeat-spanning reads. The unique reads include sequences that are found only once. The repeat-containing reads are reads with repetitive regions that are found in other gene regions as well. The repeat-spanning reads are the very long regions that cover a repetitive sequence and show the unique reads on either side of it. The assembler successfully assembles 11 contigs, with a total length of 3.12 Mbp. The biggest single piece is 2.76 Mbp, which is almost as large as the chromosome. Of the other ten, six of the fragments are much smaller and plasmids, according to the paper.
 
 The intermediate steps involve:
 1. Correction
@@ -40,7 +40,7 @@ The assembler adjusts and proofreads the aligned reads to ensure the bases in th
 <img width="840" height="131" alt="image" src="https://github.com/user-attachments/assets/71e2353b-dfd1-4ce1-b6c0-a8adbd29909a" />
 <img width="834" height="124" alt="image" src="https://github.com/user-attachments/assets/c5d3724d-d602-405c-8c5d-38f75f321eb7" />
 
-The E.faecium bacteria have one circular chromosome and ten smaller plasmids, which aligns well with what we expected and found: 11 contigs were found. There are also 48 small unassembled sequences.
+The E.faecium bacteria have one circular chromosome and six smaller plasmids, which aligns well with what we expected and found: 11 contigs were found. There are also 48 small unassembled sequences.
 <img width="428" height="362" alt="image" src="https://github.com/user-attachments/assets/00ba4734-c5fb-4081-9ada-a40a9d359556" />
 <img width="426" height="370" alt="image" src="https://github.com/user-attachments/assets/25a55977-1672-4cf6-8c54-c6b8d85dae72" />
 
