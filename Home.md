@@ -22,6 +22,7 @@ Re-analysis of *Zhang et al. 2017*: RNA-seq and Tn-seq reveal fitness determinan
 - [[Assembly Evaluation]]
 - [[Annotation]]
 - [[RNA-seq Mapping]]
+- [[Read Counting]]
 - [[Differential Expression]]
 - [[Synteny Comparison]]
 - [[Extra Analysis 1 – Functional Enrichment]]
