@@ -26,7 +26,7 @@ Re-analysis of *Zhang et al. 2017*: RNA-seq and Tn-seq reveal fitness determinan
 - [[Differential Expression]]
 - [[Synteny Comparison]]
 - [[Extra Analysis 1: Genome Assembly SPAdes]]
-- [[Extra Analysis 2 – Pathway Interpretation]]
+- [[Extra Analysis 2: Annotation refinement EggNOG]]
 - [[Troubleshooting Log]]
 - [[Daily Log]]
 
