@@ -29,6 +29,7 @@ RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant *Enteroco
 - [[Extra Analysis 2: Annotation refinement EggNOG]]
 - [[Troubleshooting Log]]
 - [[Daily Log]]
+- [[References]]
 
 ## Repository
 https://github.com/Aida-Rezaei/GenomeAnalysisProject
