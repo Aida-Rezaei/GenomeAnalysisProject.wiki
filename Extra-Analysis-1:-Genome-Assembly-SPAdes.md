@@ -6,4 +6,4 @@ The assembly length is nearly equal for both assemblies (3136909 bp for the cont
 
 <img width="1251" height="184" alt="image" src="https://github.com/user-attachments/assets/346b397a-ef0d-4e97-ac6d-5542ea879f93" />
 
-**Fig 46.** summary of the SPades results for scafold and contig assemblies
+**Fig 48.** summary of the SPades results for scaffold and contig assemblies
