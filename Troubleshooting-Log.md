@@ -1,0 +1,2 @@
+The logs and the .out files are all in the logs/ folder. The manuals of the libraries were reviewed, and I discussed some details with the TAs for troubleshooting. The parameters for different tools were used and adjusted to make the tools work.
+The assembly and the overall workflow of the pipeline and the results were desirable. Any difference from the reference genome and paper is explained in each section but they are due to the samples and the expected outcomes of the algorithm.
