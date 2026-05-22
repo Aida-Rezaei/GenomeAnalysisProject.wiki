@@ -191,7 +191,7 @@ The protein-coding genes that were annotated using phylogenetics and alignment t
 
 The hypothetical proteins, which are prominent, are not reliable. It is possible that their homologous genes/ proteins are not found in the databases (or are with low confidence), or there are weak functional annotations for them.
 
-### How can you evaluate the quality of the obtained functional annotation? 
+### 16. How can you evaluate the quality of the obtained functional annotation? 
 
 The quality of the functional annotations can be evaluated by:
 
