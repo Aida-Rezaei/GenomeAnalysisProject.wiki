@@ -7,7 +7,7 @@ In the BH samples
 
 <img width="1118" height="474" alt="image" src="https://github.com/user-attachments/assets/74ce77ab-ab1e-4b1a-99d0-f7de800d03ad" />
 
-**Fig 35.** RNAseq BWA and SAMtools results for BH conditions
+**Fig 36.** RNAseq BWA and SAMtools results for BH conditions
 
 In the serum samples:
 - ERR1797969: 95.92% of the reads were mapped accurately
@@ -16,7 +16,7 @@ In the serum samples:
 
 <img width="1198" height="485" alt="image" src="https://github.com/user-attachments/assets/fdd103e7-16f2-4171-8705-0612d31cfd35" />
 
-**Fig 36.** RNAseq BWA and SAMtools results for Serum conditions
+**Fig 37.** RNAseq BWA and SAMtools results for Serum conditions
 
 The mapping is lower in the human serum than in the BH samples because the conditions in the serum can cause a stress that can repress the expression of certain genes. It is also possible that these conditions caused a contamination.   
 
